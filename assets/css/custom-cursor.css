@@ -1,0 +1,137 @@
+/**
+ * Custom Cursor WP - Estilos CSS
+ * Estilos adicionales para el cursor personalizado
+ */
+
+/* Estilos para elementos con cursor personalizado */
+.custom-cursor-link {
+    transition: all 0.3s ease;
+}
+
+.custom-cursor-link:hover {
+    transform: scale(1.02);
+}
+
+/* Efecto especial para enlaces */
+a.custom-cursor-link:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 3px;
+}
+
+/* Efecto para botones */
+button.custom-cursor-link:hover,
+input[type="submit"].custom-cursor-link:hover,
+input[type="button"].custom-cursor-link:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transform: translateY(-2px);
+}
+
+/* Estilos para elementos de Gutenberg */
+.wp-block-button__link.custom-cursor-link:hover,
+.wp-element-button.custom-cursor-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Cursor personalizado para formularios */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="search"],
+textarea,
+select {
+    cursor: text !important;
+}
+
+/* Cursor para elementos arrastrables */
+[draggable="true"] {
+    cursor: grab !important;
+}
+
+[draggable="true"]:active {
+    cursor: grabbing !important;
+}
+
+/* Cursor para elementos de texto seleccionable */
+p, h1, h2, h3, h4, h5, h6, span, div {
+    cursor: text !important;
+}
+
+        /* Cursor para elementos de navegación */
+        .nav-menu li a,
+        .wp-block-navigation__container a {
+            cursor: url('../cursor-pointer.png'), pointer !important;
+        }
+        
+        /* Cursor para elementos de menú móvil */
+        .wp-block-navigation__responsive-container-open,
+        .wp-block-navigation__responsive-container-close {
+            cursor: url('../cursor-pointer.png'), pointer !important;
+        }
+        
+        /* Cursor para elementos de búsqueda */
+        .wp-block-search__button {
+            cursor: url('../cursor-pointer.png'), pointer !important;
+        }
+        
+        /* Cursor para elementos de archivo */
+        .wp-block-file__button {
+            cursor: url('../cursor-pointer.png'), pointer !important;
+        }
+
+/* Estilos responsivos */
+@media (max-width: 768px) {
+    .custom-cursor-link:hover {
+        transform: none;
+    }
+    
+    button.custom-cursor-link:hover,
+    input[type="submit"].custom-cursor-link:hover,
+    input[type="button"].custom-cursor-link:hover {
+        transform: none;
+        box-shadow: none;
+    }
+}
+
+/* Animación de carga para el cursor */
+@keyframes cursor-loading {
+    0% { opacity: 0.5; }
+    50% { opacity: 1; }
+    100% { opacity: 0.5; }
+}
+
+.cursor-loading {
+    animation: cursor-loading 1.5s infinite;
+}
+
+/* Estilos para modo oscuro */
+@media (prefers-color-scheme: dark) {
+    .custom-cursor-link:hover {
+        filter: brightness(1.2);
+    }
+}
+
+/* Estilos para modo de alto contraste */
+@media (prefers-contrast: high) {
+    .custom-cursor-link:hover {
+        outline: 2px solid currentColor;
+        outline-offset: 2px;
+    }
+}
+
+/* Estilos para modo de movimiento reducido */
+@media (prefers-reduced-motion: reduce) {
+    .custom-cursor-link,
+    .custom-cursor-link:hover {
+        transition: none;
+        transform: none;
+    }
+    
+    button.custom-cursor-link:hover,
+    input[type="submit"].custom-cursor-link:hover,
+    input[type="button"].custom-cursor-link:hover {
+        transform: none;
+        box-shadow: none;
+    }
+}

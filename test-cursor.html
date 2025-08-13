@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Custom Cursor WP</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f5f5f5;
+        }
+        .test-section {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .cursor-normal {
+            cursor: url('cursor-default.png'), auto;
+        }
+        .cursor-link {
+            cursor: url('cursor-pointer.png'), pointer;
+        }
+        .test-button {
+            background: #0073aa;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 4px;
+            margin: 10px;
+            cursor: url('cursor-pointer.png'), pointer;
+        }
+        .test-link {
+            color: #0073aa;
+            text-decoration: underline;
+            margin: 10px;
+            cursor: url('cursor-pointer.png'), pointer;
+        }
+        .debug-info {
+            background: #e7f3ff;
+            border: 1px solid #b3d9ff;
+            padding: 15px;
+            border-radius: 4px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body class="cursor-normal">
+    <h1>🧪 Test Custom Cursor WP</h1>
+    
+    <div class="debug-info">
+        <h3>Información de Debug:</h3>
+        <p><strong>Cursor Normal:</strong> cursor-default.png</p>
+        <p><strong>Cursor para Enlaces:</strong> cursor-pointer.png</p>
+        <p><strong>Instrucciones:</strong> Pasa el mouse por diferentes áreas para probar los cursores</p>
+    </div>
+    
+    <div class="test-section">
+        <h2>Área de Cursor Normal</h2>
+        <p>Esta área debería mostrar el cursor normal (cursor-default.png). Pasa el mouse aquí para verificar.</p>
+        <p>El cursor normal se aplica a elementos de texto, párrafos, encabezados, etc.</p>
+    </div>
+    
+    <div class="test-section">
+        <h2>Área de Cursor para Enlaces</h2>
+        <p>Estos elementos deberían mostrar el cursor para enlaces (cursor-pointer.png):</p>
+        <a href="#" class="test-link">Este es un enlace de prueba</a><br>
+        <button class="test-button">Este es un botón de prueba</button><br>
+        <span class="test-link" style="cursor: pointer;">Este span tiene cursor pointer</span>
+    </div>
+    
+    <div class="test-section">
+        <h2>Formulario de Prueba</h2>
+        <form>
+            <label for="test-input">Campo de texto:</label><br>
+            <input type="text" id="test-input" placeholder="Escribe algo aquí"><br><br>
+            
+            <label for="test-textarea">Área de texto:</label><br>
+            <textarea id="test-textarea" placeholder="Área de texto"></textarea><br><br>
+            
+            <button type="submit" class="test-button">Enviar</button>
+        </form>
+    </div>
+    
+    <div class="test-section">
+        <h2>Elementos de Lista</h2>
+        <ul>
+            <li>Elemento de lista 1</li>
+            <li>Elemento de lista 2</li>
+            <li>Elemento de lista 3</li>
+        </ul>
+    </div>
+    
+    <div class="test-section">
+        <h2>Tabla de Prueba</h2>
+        <table border="1" style="width: 100%;">
+            <tr>
+                <th>Encabezado 1</th>
+                <th>Encabezado 2</th>
+            </tr>
+            <tr>
+                <td>Celda 1</td>
+                <td>Celda 2</td>
+            </tr>
+        </table>
+    </div>
+    
+    <script>
+        // Función para cambiar cursores dinámicamente
+        document.addEventListener('keydown', function(e) {
+            switch(e.key) {
+                case '1':
+                    document.body.className = 'cursor-normal';
+                    console.log('Cursor cambiado a normal');
+                    break;
+                case '2':
+                    document.body.className = 'cursor-link';
+                    console.log('Cursor cambiado a enlace');
+                    break;
+                case '3':
+                    document.body.className = '';
+                    console.log('Cursor reset a default');
+                    break;
+            }
+        });
+        
+        // Mostrar instrucciones
+        console.log('Custom Cursor WP Test - Teclas de control:');
+        console.log('1: Cursor normal');
+        console.log('2: Cursor para enlaces');
+        console.log('3: Cursor por defecto del navegador');
+    </script>
+</body>
+</html>
