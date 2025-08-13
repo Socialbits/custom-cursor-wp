@@ -1,15 +1,23 @@
 # Custom Cursor WP
 
-Un plugin de WordPress que te permite cambiar el cursor del sitio web por imágenes personalizadas.
+Un plugin de WordPress que te permite cambiar el cursor del sitio web por imágenes personalizadas de ovni.
 
 ## 🚀 Características
 
-- **Cursor personalizado**: Cambia el cursor normal por una imagen
+- **Cursor personalizado**: Cambia el cursor normal por una imagen de ovni
 - **Cursor para enlaces**: Cursor especial cuando pasas el mouse sobre enlaces y botones
 - **Panel de administración**: Configura fácilmente las imágenes del cursor
 - **Compatibilidad**: Funciona con todos los temas de WordPress
 - **Responsivo**: Se adapta a dispositivos móviles
 - **Accesibilidad**: Respeta las preferencias de accesibilidad del usuario
+
+## 🖼️ Vista Previa
+
+### Cursor Normal (Default)
+![Cursor Normal](ejemplo-default.png)
+
+### Cursor para Enlaces (Pointer)
+![Cursor para Enlaces](ejemplo-pointer.png)
 
 ## 📦 Instalación
 
@@ -35,7 +43,7 @@ Un plugin de WordPress que te permite cambiar el cursor del sitio web por imáge
 1. Activa el plugin
 2. Ve a **Ajustes > Custom Cursor**
 3. Configura las URLs de las imágenes:
-   - **Cursor Normal**: Imagen para el cursor general (recomendado 32x32px)
+   - **Cursor Normal**: Imagen para el cursor general (recomendado: 32x32px)
    - **Cursor para Enlaces**: Imagen para enlaces y botones
 
 ### Imágenes incluidas
@@ -76,6 +84,8 @@ custom-cursor-wp/
 │       └── custom-cursor.js  # Funcionalidades JavaScript
 ├── cursor-default.png        # Imagen del cursor normal
 ├── cursor-pointer.png        # Imagen del cursor para enlaces
+├── ejemplo-default.png       # Imagen de ejemplo para cursor normal
+├── ejemplo-pointer.png       # Imagen de ejemplo para cursor de enlaces
 └── README.md                # Este archivo
 ```
 
